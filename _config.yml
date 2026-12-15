@@ -1,0 +1,6 @@
+title: Jia-Wei Wang | Edge AI & GPU Software Engineer
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
